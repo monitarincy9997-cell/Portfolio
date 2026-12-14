@@ -1,0 +1,63 @@
+{
+  "name": "Monita Rincy",
+  "title": "Computer Science Engineering Student",
+  "college": "HITAM",
+  "about": [
+    "I'm Monita Rincy, a Computer Science Engineering student at HITAM. I'm developing my skills across programming, databases, web technologies, and app development.",
+    "I enjoy collaborating on ideas, experimenting with new tools, and growing through practical projects. This portfolio is a snapshot of what I'm learning and building, and I'll keep adding to it as my journey progresses."
+  ],
+  "facts": [
+    { "label": "Education", "value": "Computer Science Engineering" },
+    { "label": "College", "value": "HITAM" },
+    { "label": "Currently exploring", "value": "Software · Cloud · Security" }
+  ],
+  "skills": [
+    { "name": "HTML", "text": "Structuring clean and accessible web pages." },
+    { "name": "CSS", "text": "Creating responsive and thoughtful interfaces." },
+    { "name": "Java", "text": "Learning object-oriented programming concepts." },
+    { "name": "Python", "text": "Building programming logic and problem-solving skills." },
+    { "name": "DBMS", "text": "Understanding databases, SQL, and data management." },
+    { "name": "Flutter", "text": "Exploring cross-platform mobile application development." }
+  ],
+  "interests": [
+    { "title": "Software Development", "text": "Turning ideas into working applications and learning clean, practical ways to build them." },
+    { "title": "Cloud Computing", "text": "Exploring how applications are hosted, secured and connected using cloud services." },
+    { "title": "Cybersecurity", "text": "Learning how systems and user data are protected, from secure sign-in to safe data handling." }
+  ],
+  "projects": [
+    {
+      "number": "01",
+      "title": "LEGION",
+      "text": "An AI-assisted field inspection platform for Legal Metrology officers. It helps screen packaged commodity labels, extract declarations using OCR and support officer verification.",
+      "focus": ["Label screening", "OCR declaration extraction", "Officer verification"],
+      "tags": "AI · Legal Metrology"
+    },
+    {
+      "number": "02",
+      "title": "Pegasus AI",
+      "text": "A personalized AI-powered learning platform designed to provide adaptive lessons, quizzes, progress tracking and personalized learning experiences.",
+      "focus": ["Adaptive lessons", "Quizzes", "Progress tracking", "Personalized learning"],
+      "tags": "AI · Education"
+    },
+    {
+      "number": "03",
+      "title": "Blockchain Supply Chain",
+      "text": "A blockchain-based supply chain transparency concept for import and export, focusing on traceability, secure document management and reducing document tampering.",
+      "focus": ["Traceability", "Secure document management", "Reducing document tampering"],
+      "tags": "Blockchain · Supply Chain"
+    }
+  ],
+  "strengths": [
+    { "title": "Curious learner", "text": "Always keen to understand how things work." },
+    { "title": "Creative problem solver", "text": "Enjoys finding practical, thoughtful solutions." },
+    { "title": "Team collaboration", "text": "Works well with others and shares ideas openly." },
+    { "title": "Adaptability", "text": "Comfortable picking up new tools and concepts." },
+    { "title": "Communication & presentation", "text": "Explains ideas clearly and confidently." },
+    { "title": "Project-based learning", "text": "Learns best by building and experimenting." }
+  ],
+  "contact": {
+    "email": "monitarincy9997@gamil.com",
+    "linkedin": "https://www.linkedin.com/in/monita-rincy-94849b37b/",
+    "github": "https://github.com/monitarincy9997"
+  }
+}

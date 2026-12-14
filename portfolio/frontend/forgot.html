@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reset password | Monita Rincy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="forgot">
+  <main class="stage">
+    <div class="auth-card">
+      <a class="back" href="login.html">← Back to log in</a>
+      <div class="mark">MR</div>
+      <div class="kicker">Forgot something?</div>
+      <h1>Reset password</h1>
+      <p class="sub">We'll email you a 6-digit code to choose a new password.</p>
+
+      <div id="alert" role="alert" hidden></div>
+
+      <form id="step1" novalidate>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <button class="btn btn-primary btn-block" id="send" type="submit">Send code</button>
+      </form>
+
+      <form id="step2" novalidate hidden>
+        <div class="field">
+          <label for="code">Code from your email</label>
+          <input id="code" class="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="······" required>
+        </div>
+        <div class="field">
+          <label for="newPassword">New password</label>
+          <div class="wrap">
+            <input id="newPassword" type="password" autocomplete="new-password" placeholder="Choose a new password" required>
+            <button class="toggle" type="button" data-toggle-password="newPassword" aria-pressed="false">Show</button>
+          </div>
+          <ul class="rules" id="rules">
+            <li data-rule="len">8+ characters</li><li data-rule="lower">lowercase</li><li data-rule="upper">uppercase</li><li data-rule="num">number</li><li data-rule="sym">symbol</li>
+          </ul>
+        </div>
+        <div class="field">
+          <label for="confirm">Confirm new password</label>
+          <div class="wrap">
+            <input id="confirm" type="password" autocomplete="new-password" placeholder="Repeat the new password" required>
+            <button class="toggle" type="button" data-toggle-password="confirm" aria-pressed="false">Show</button>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-block" id="reset" type="submit">Update password</button>
+      </form>
+
+      <p class="secure">Secured by Amazon Cognito</p>
+    </div>
+  </main>
+  <script src="js/config.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "monita-portfolio-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "API for Monita Rincy's portfolio: Cognito authentication + RDS MySQL profiles",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.600.0",
+    "@aws-sdk/client-secrets-manager": "^3.600.0",
+    "aws-jwt-verify": "^4.0.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mysql2": "^3.11.5"
+  }
+}
